@@ -4,19 +4,16 @@ use typst_utils::{PicoStr, ResolvedPicoStr};
 use crate::diag::StrResult;
 use crate::foundations::{Repr, Str, bail, func, scope, ty};
 
-/// A label for an element.
+/// 要素に付けるラベル。
 ///
-/// Inserting a label into content attaches it to the closest preceding element
-/// that is not a space. The preceding element must be in the same scope as the
-/// label, which means that `[Hello #[<label>]]`, for instance, wouldn't work.
+/// コンテンツにラベルを挿入すると、そのラベルは空白を除く直前の要素に付きます。
+/// 直前の要素はラベルと同じスコープ内になければならないため、例えば`[Hello #[<label>]]`と書いても動作しません。
 ///
-/// A labelled element can be [referenced]($ref), [queried]($query) for, and
-/// [styled]($styling) through its label.
+/// ラベル付き要素は、そのラベルを使って[参照]($ref)したり、[検索]($query)したり、[スタイルを設定]($styling)したりできます。
 ///
-/// Once constructed, you can get the name of a label using
-/// [`str`]($str/#constructor).
+/// 作成したラベルの名前は、[`str`]($str/#constructor)で取得できます。
 ///
-/// # Example
+/// # 例
 /// ```example
 /// #show <a>: set text(blue)
 /// #show label("b"): set text(red)
@@ -25,16 +22,16 @@ use crate::foundations::{Repr, Str, bail, func, scope, ty};
 /// *Strong* #label("b")
 /// ```
 ///
-/// # Syntax
-/// This function also has dedicated syntax: You can create a label by enclosing
-/// its name in angle brackets. This works both in markup and code. A label's
-/// name can contain letters, numbers, `_`, `-`, `:`, and `.`. A label cannot
-/// be empty.
+/// # 構文 { #syntax }
+/// この関数には専用の構文もあります。
+/// 名前を山括弧で囲むことで、ラベルを作成できます。
+/// この構文はマークアップ中とコード中のどちらでも動作します。
+/// ラベルの名前には、文字、数字、`_`、`-`、`:`、`.`を使用できます。
+/// ラベルは空にできません。
 ///
-/// Note that there is a syntactical difference when using the dedicated syntax
-/// for this function. In the code below, the `[<a>]` terminates the heading and
-/// thus attaches to the heading itself, whereas the `[#label("b")]` is part of
-/// the heading and thus attaches to the heading's text.
+/// 専用の構文と関数呼び出しでは、構文上の扱いが異なることに注意してください。
+/// 以下のコードの`[<a>]`は見出しを終わらせるため、見出しそのものに付きます。
+/// 一方、`[#label("b")]`は見出しの一部であるため、見出しのテキストに付きます。
 ///
 /// ```typ
 /// // Equivalent to `#heading[Introduction] <a>`.
@@ -44,8 +41,8 @@ use crate::foundations::{Repr, Str, bail, func, scope, ty};
 /// = Conclusion #label("b")
 /// ```
 ///
-/// Currently, labels can only be attached to elements in markup mode, not in
-/// code mode. This might change in the future.
+/// 現在、ラベルを要素に付けられるのはマークアップモードのみで、コードモードでは付けられません。
+/// この点は将来変更される可能性があります。
 #[ty(scope, cast)]
 #[derive(Debug, Copy, Clone, Eq, PartialEq, Hash)]
 pub struct Label(PicoStr);
@@ -72,13 +69,12 @@ impl Label {
 
 #[scope]
 impl Label {
-    /// Creates a label from a string.
+    /// 文字列からラベルを作成。
     #[func(constructor)]
     pub fn construct(
-        /// The name of the label.
+        /// ラベルの名前。
         ///
-        /// Unlike the [dedicated syntax](#syntax), this constructor accepts
-        /// any non-empty string, including names with special characters.
+        /// [専用の構文](#syntax)とは異なり、このコンストラクターは、空でない文字列であれば特殊文字を含む名前でも受け付けます。
         name: Str,
     ) -> StrResult<Label> {
         if name.is_empty() {
