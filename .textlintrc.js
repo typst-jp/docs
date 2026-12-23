@@ -2,7 +2,10 @@
 
 /** @type {import("@textlint/config-loader").TextlintConfigDescriptor} */
 module.exports = {
-  plugins: ["html"],
+  plugins: {
+    html: true,
+    "@textlint/markdown": { cjkFriendlyEmphasis: true },
+  },
   filters: {
     comments: true,
     allowlist: {
