@@ -44,7 +44,7 @@ jobs:
       - name: Install dependencies
         run: bun install --frozen-lockfile
       - name: Lint Markdown using textlint
-        run: bun run --bun textlint-md
+        run: bun run --bun textlint-md --format github
 
   textlint-html:
     runs-on: ubuntu-24.04
@@ -63,4 +63,4 @@ jobs:
       - name: Install dependencies
         run: bun install --frozen-lockfile
       - name: Lint HTML using textlint
-        run: bun run --bun textlint-html
+        run: bun run --bun textlint-html --format github
