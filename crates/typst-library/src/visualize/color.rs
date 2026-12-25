@@ -829,7 +829,7 @@ impl Color {
 
     /// Returns the color's RGB(A) hex representation (such as `#ffaa32` or
     /// `#020304fe`). The alpha component (last two digits in `#020304fe`) is
-    /// omitted if it is equal to `ff` (255 / 100%).
+    /// omitted if it is equal to `ff` (255 or 100%).
     #[func]
     pub fn to_hex(self) -> EcoString {
         let (r, g, b, a) = self.to_rgb().into_format::<u8, u8>().into_components();

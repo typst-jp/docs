@@ -48,7 +48,7 @@ use crate::foundations::{
 ///
 /// # 要素関数
 /// [見出し]($heading)や[表]($table)のような、いくつかの関数は*要素*と結びついており、呼び出すとその種類に応じた要素を作成します。
-/// さらに、通常の関数とは異なり、要素関数は[setルール]($styling/#set-rules)、[showルール]($styling/#show-rules)および [セレクター]($selector)で使用可能です。
+/// さらに、通常の関数とは異なり、要素関数は[setルール]($styling/#set-rules)、[showルール]($styling/#show-rules)および[セレクター]($selector)で使用可能です。
 ///
 /// # 関数スコープ
 /// 関数は、[モジュール]($scripting/#modules)と同様に自身のスコープ内に関連する定義を保持できます。
