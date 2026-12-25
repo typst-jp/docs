@@ -13,6 +13,12 @@ module.exports = {
     },
   },
   rules: {
+    "preset-ja-spacing": {
+      // デフォルトで無効のため
+      "ja-space-around-emphasis": { cjkFriendlyEmphasis: true },
+      // デフォルトで無効のため
+      "ja-space-around-strong": { cjkFriendlyEmphasis: true },
+    },
     "preset-ja-technical-writing": {
       // 原文に依存するため
       "max-comma": false,
