@@ -251,9 +251,8 @@ You can import nested items using dot notation: <code><span class="typ-key">impo
 </li>
 <li>
 <p><strong>アイテムのインポート:</strong> <code><span class="typ-key">import</span> <span class="typ-str">&quot;bar.typ&quot;</span><span class="typ-punct">:</span> a<span class="typ-punct">,</span> b</code> <br />
-パス<code>bar.typ</code>にあるファイルを評価して、変数<code>a</code>と<code>b</code>の値
-（これらは<code>bar.typ</code>で、例えば<code><span class="typ-key">let</span></code>バインディングを通じて定義されている必要があります）
-を抽出し、現在のファイルで定義します。  <code>a, b</code>を<code>*</code>に置き換えると、モジュールで定義された全ての変数が読み込まれます。
+パス<code>bar.typ</code>にあるファイルを評価して、変数<code>a</code>と<code>b</code>の値（これらは<code>bar.typ</code>で、例えば<code><span class="typ-key">let</span></code>バインディングを通じて定義されている必要があります）を抽出し、現在のファイルで定義します。
+<code>a, b</code>を<code>*</code>に置き換えると、モジュールで定義された全ての変数が読み込まれます。
 次のように、<code>as</code>キーワードを使用してモジュール名を変更できます。
 <code><span class="typ-key">import</span> <span class="typ-str">&quot;bar.typ&quot;</span><span class="typ-punct">:</span> a <span class="typ-key">as</span> one<span class="typ-punct">,</span> b <span class="typ-key">as</span> two</code></p>
 </li>
