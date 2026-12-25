@@ -17,7 +17,7 @@ use crate::loading::{DataSource, Load};
 ///
 /// | CBORの値 | Typstへの変換先 |
 /// | -------- | -------------- |
-/// | integer  | [`int`] または [`float`] |
+/// | integer  | [`int`]または[`float`] |
 /// | bytes    | [`bytes`]      |
 /// | float    | [`float`]      |
 /// | text     | [`str`]        |

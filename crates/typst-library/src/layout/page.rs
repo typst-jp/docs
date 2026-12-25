@@ -398,7 +398,7 @@ impl LocalName for PageElem {
 /// [ページの高さ]($page.height)を`{auto}`にすると、手動改ページが現れるまで
 /// ページが動的に伸びます。
 ///
-/// ページ分割は、ページの先頭や末尾に単独の行が残る（_widows_ / _orphans_）ことを
+/// ページ分割は、ページの先頭や末尾に単独の行が残る（_widows_/_orphans_）ことを
 /// 避けようとします。この挙動は[`text.costs`]で調整できます。
 #[elem(title = "Page Break")]
 pub struct PagebreakElem {

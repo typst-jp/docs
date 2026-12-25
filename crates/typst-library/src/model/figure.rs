@@ -39,7 +39,7 @@ use crate::visualize::ImageElem;
 /// ) <glacier>
 /// ```
 ///
-/// 図表に [tables]($table) を挿入してキャプションも付けられます。
+/// 図表に[tables]($table)を挿入してキャプションも付けられます。
 /// 図表は表を含むことを検出し、自動的に別のカウンターを使用します。
 ///
 /// ```example
@@ -111,7 +111,7 @@ use crate::visualize::ImageElem;
 /// 読み上げ順序の中で最も自然な位置にそのマークアップを配置してください。
 #[elem(scope, Locatable, Tagged, Synthesize, Count, ShowSet, Refable, Outlinable)]
 pub struct FigureElem {
-    /// 図表のコンテンツ。多くの場合、 [image] が使われます。
+    /// 図表のコンテンツ。多くの場合、[image]が使われます。
     #[required]
     pub body: Content,
 
@@ -139,7 +139,7 @@ pub struct FigureElem {
     /// - `{top}`： ページの上部に置かれる。
     /// - `{bottom}`： ページの下部に置かれる。
     ///
-    /// 本文のコンテンツと図表の間隔は`place`関数の [`clearance`]($place.clearance) 引数によって制御します。
+    /// 本文のコンテンツと図表の間隔は`place`関数の[`clearance`]($place.clearance)引数によって制御します。
     ///
     /// ```example
     /// #set page(height: 200pt)

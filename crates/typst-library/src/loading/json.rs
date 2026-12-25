@@ -47,7 +47,7 @@ use crate::loading::{DataSource, Load, Readable};
 /// | -------- | -------------- |
 /// | `null`   | `{none}`       |
 /// | bool     | [`bool`]       |
-/// | number   | [`float`] または [`int`] |
+/// | number   | [`float`]または[`int`] |
 /// | string   | [`str`]        |
 /// | array    | [`array`]      |
 /// | object   | [`dictionary`] |
