@@ -919,7 +919,7 @@ fn type_outline(model: &TypeModel) -> Vec<OutlineItem> {
     if let Some(func) = &model.constructor {
         outline.push(OutlineItem {
             id: "constructor".into(),
-            name: "コンストラクタ".into(),
+            name: "コンストラクター".into(),
             children: func_outline(func, "constructor"),
         });
     }

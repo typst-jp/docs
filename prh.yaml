@@ -223,6 +223,8 @@ rules:
     patterns:
       - 訳ではない
   # カタカナ語の末尾の長音の統一
+  - expected: コンストラクター
+    pattern: /コンストラクタ(?!ー)/
   - expected: コンピューター
     pattern: /コンピュータ(?!ー)/
   - expected: パラメーター
