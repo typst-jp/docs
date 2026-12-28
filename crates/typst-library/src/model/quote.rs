@@ -28,7 +28,7 @@ use crate::text::{SmartQuotes, SpaceElem, TextElem};
 /// ]
 /// ```
 ///
-/// デフォルトでは、ブロック引用には左右それぞれ `{1em}` のパディングが設定されており、
+/// デフォルトでは、ブロック引用には左右それぞれ`{1em}`のパディングが設定されており、
 /// 配置やパディングはshowルールで制御できます。
 /// ```example
 /// #set quote(block: true)

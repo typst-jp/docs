@@ -401,7 +401,7 @@ impl Datetime {
     }
 
     /// 年の通算日（1年の中での通し番号）を返します。
-    /// 日付を持たない時刻の場合は `{none}` になります。
+    /// 日付を持たない時刻の場合は`{none}`になります。
     #[func]
     pub fn ordinal(&self) -> Option<u16> {
         match self {

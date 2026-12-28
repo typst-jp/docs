@@ -280,7 +280,7 @@ pub struct BlockElem {
     /// また、ブロックの間隔は段落の[`spacing`]($par.spacing)よりも優先されます。
     ///
     /// これは`above`と`below`を同じ値に設定するためだけの短縮記法であることに注意してください。
-    /// `above`と`below`の値は異なる可能性があるため、[context]ブロックでは`{block.above}`と `{block.below}`にのみアクセスでき、`{block.spacing}`には直接アクセスできません。
+    /// `above`と`below`の値は異なる可能性があるため、[context]ブロックでは`{block.above}`と`{block.below}`にのみアクセスでき、`{block.spacing}`には直接アクセスできません。
     ///
     /// このプロパティはshowルールと組み合わせて使用することで、任意のブロックレベル要素の周りの間隔を調整できます。
     ///
