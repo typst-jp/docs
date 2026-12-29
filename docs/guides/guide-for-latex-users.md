@@ -454,7 +454,7 @@ orders of magnitude, so give it a try!
 
 Functions are Typst's "commands" and can transform their arguments to an output
 value, including document _content._ Functions are "pure", which means that they
-cannot have any effects beyond creating an output value / output content. This
+cannot have any effects beyond creating an output value/output content. This
 is in stark contrast to LaTeX macros that can have arbitrary effects on your
 document.
 

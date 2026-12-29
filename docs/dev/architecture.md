@@ -99,7 +99,7 @@ Typst implements a tree-walking interpreter. To evaluate a piece of source, you
 first create a `Vm` with a scope stack. Then, the AST is recursively evaluated
 through trait impls of the form `fn eval(&self, vm: &mut Vm) -> Result<Value>`.
 An interesting detail is how closures are dealt with: When the interpreter sees
-a closure / function definition, it walks the body of the closure and finds all
+a closure/function definition, it walks the body of the closure and finds all
 accesses to variables that aren't defined within the closure. It then clones the
 values of all these variables (it _captures_ them) and stores them alongside the
 closure's syntactical definition in a closure value. When the closure is called,

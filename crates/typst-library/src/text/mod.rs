@@ -664,7 +664,7 @@ pub struct TextElem {
     #[ghost]
     pub historical_ligatures: bool,
 
-    /// Which kind of numbers / figures to select. When set to `{auto}`, the
+    /// Which kind of numbers/figures to select. When set to `{auto}`, the
     /// default numbers for the font are used.
     ///
     /// ```example
@@ -678,7 +678,7 @@ pub struct TextElem {
     #[ghost]
     pub number_type: Smart<NumberType>,
 
-    /// The width of numbers / figures. When set to `{auto}`, the default
+    /// The width of numbers/figures. When set to `{auto}`, the default
     /// numbers for the font are used.
     ///
     /// ```example
@@ -1201,7 +1201,7 @@ cast! {
     },
 }
 
-/// Which kind of numbers / figures to select.
+/// Which kind of numbers/figures to select.
 #[derive(Debug, Copy, Clone, Eq, PartialEq, Hash, Cast)]
 pub enum NumberType {
     /// Numbers that fit well with capital text (the OpenType `lnum`
@@ -1212,7 +1212,7 @@ pub enum NumberType {
     OldStyle,
 }
 
-/// The width of numbers / figures.
+/// The width of numbers/figures.
 #[derive(Debug, Copy, Clone, Eq, PartialEq, Hash, Cast)]
 pub enum NumberWidth {
     /// Numbers with glyph-specific widths (the OpenType `pnum` font feature).

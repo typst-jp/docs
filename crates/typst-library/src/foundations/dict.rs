@@ -46,7 +46,7 @@ pub use crate::__dict as dict;
 ///
 /// You can iterate over the pairs in a dictionary using a [for
 /// loop]($scripting/#loops). This will iterate in the order the pairs were
-/// inserted / declared initially.
+/// inserted/declared initially.
 ///
 /// Dictionaries can be added with the `+` operator and [joined together]($scripting/#blocks).
 /// They can also be [spread]($arguments/#spreading) into a function call or

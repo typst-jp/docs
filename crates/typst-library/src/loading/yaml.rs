@@ -39,7 +39,7 @@ use crate::loading::{DataSource, Load, Readable};
 /// | ------------------------------------- | -------------------- |
 /// | null値 (`null`、`~`、空の` `)          | `{none}`             |
 /// | boolean                               | [`bool`]             |
-/// | number                                | [`float`] または [`int`] |
+/// | number                                | [`float`]または[`int`] |
 /// | string                                | [`str`]              |
 /// | sequence                              | [`array`]            |
 /// | mapping                               | [`dictionary`]       |

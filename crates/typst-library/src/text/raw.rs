@@ -115,7 +115,7 @@ use crate::visualize::Color;
 /// 既定で無効化されます。
 #[elem(
     scope,
-    title = "Raw Text / Code",
+    title = "Raw Text/Code",
     Synthesize,
     Locatable,
     Tagged,
@@ -654,7 +654,7 @@ fn format_theme_error(error: syntect::LoadingError) -> LoadError {
 ///
 /// 行番号、ハイライトされていない生テキスト、ハイライトされたテキスト、
 /// rawブロックの最初の行や最後の行であるかどうかなどの、行のさまざまなプロパティにアクセスできます。
-#[elem(name = "line", title = "Raw Text / Code Line", Tagged, PlainText)]
+#[elem(name = "line", title = "Raw Text/Code Line", Tagged, PlainText)]
 pub struct RawLine {
     /// 1始まりのrawブロック内の行番号。
     #[required]
