@@ -8,15 +8,15 @@ use crate::foundations::{
     CastInfo, FromValue, IntoValue, Reflect, Repr, Type, Value, cast, ty,
 };
 
-/// A value that indicates the absence of any other value.
+/// 他の値が存在しないことを示す値。
 ///
-/// The none type has exactly one value: `{none}`.
+/// none型の値は`{none}`の1つだけです。
 ///
-/// When inserted into the document, it is not visible. This is also the value
-/// that is produced by empty code blocks. It can be
-/// [joined]($scripting/#blocks) with any value, yielding the other value.
+/// `{none}`は文書に挿入しても表示されません。
+/// 空のコードブロックが生成する値でもあります。
+/// どの値とも[結合]($scripting/#blocks)でき、その結果はもう一方の値になります。
 ///
-/// # Example
+/// # 例
 /// ```example
 /// Not visible: #none
 /// ```
